@@ -3,7 +3,7 @@
 
 const DEV_MODE = true;
 const STORAGE_KEY = 'bnp_users_data';
-const DATA_VERSION = 1
+const DATA_VERSION = 3
  ; // ⚡ INCRÉMENTER CE NUMÉRO À CHAQUE MODIFICATION
 
 class UserService {
@@ -433,7 +433,7 @@ class UserService {
         location: 'Brest, France',
         manager: 'Lucien Vollet',
         balance: 113094.00,
-        isBlocked: false,
+        isBlocked: true,
         canTransferWhenBlocked: false,
         unlockFee:null,
         blockReason: null,
